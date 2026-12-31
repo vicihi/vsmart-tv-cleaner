@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings">Cài đặt</string>
+    <string name="live_tv">Truyền hình</string>
+    <string name="hidden_apps">Ứng dụng đã ẩn (%1$d)</string>
+    <string name="back_to_apps">Quay lại ứng dụng</string>
+    <string name="menu_move">Di chuyển</string>
+    <string name="menu_hide">Ẩn</string>
+    <string name="menu_show">Hiện lại</string>
+    <string name="menu_info">Thông tin và gỡ cài đặt</string>
+    <string name="move_help">Dùng phím mũi tên để di chuyển, rồi bấm OK</string>
+    <string name="first_hint">Giữ OK trên ứng dụng để di chuyển hoặc ẩn</string>
+    <string name="no_apps">Chưa có ứng dụng. Hãy cài từ Cửa hàng Play.</string>
+    <string name="no_ports">TV không cung cấp danh sách cổng. Hãy dùng nút Nguồn vào trên điều khiển.</string>
+    <string name="cannot_open">Không mở được %1$s</string>
+    <string name="cannot_open_port">Không mở được %1$s. Hãy dùng nút Nguồn vào trên điều khiển.</string>
+</resources>
