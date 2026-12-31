@@ -1,0 +1,12 @@
+# Private signing key: never publish it
+*.keystore
+*.jks
+
+# Build output
+simple-home/build/
+*.apk
+*.idsig
+
+# Backups and reports hold your TV's serial number and app list
+vsmart-tv-backup/
+tv-report.txt
