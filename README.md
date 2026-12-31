@@ -4,6 +4,8 @@ Turns off background bloat on a Vsmart (VinSmart) Android TV and replaces its ho
 
 It runs from a Linux PC over Wi-Fi. You don't need a cable or root, and Undo reverses the changes.
 
+**100% vibe coded with Claude Opus 5.6.**
+
 ![Simple Home](docs/simple-home.png)
 
 *Simple Home in a test render. On a TV, the plain blocks show each app's own picture.*
